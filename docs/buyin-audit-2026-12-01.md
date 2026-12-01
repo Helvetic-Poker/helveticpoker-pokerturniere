@@ -103,7 +103,7 @@ Datencommit: [92f0e02 – Add seven missing Prestige Buy-in.info events and reco
 
 [Artifact 15462451230](https://github.com/Helvetic-Poker/helveticpoker-pokerturniere/actions/runs/46597093438/artifacts/15462451230)
 
-ZIP-SHA-256: `62dc4d...bda0c590` (vollständig geprüft im Laufprotokoll).
+ZIP-SHA-256: `62dc4ddb5a06c6a9701238741852deb59069a9f7c0e06478c146c197bda0c590` (vollständig geprüft im Laufprotokoll).
 
 - Neun `data/*.json`-Dateien, insgesamt 988 Turnierdatensätze.
 - Zwei separate Cash-Game-JSON-Dateien.
