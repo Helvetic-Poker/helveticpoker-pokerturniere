@@ -47,3 +47,30 @@ Das Basler Poker Festival im Grand Casino Basel (03.–06.12.) wurde ergänzend 
 
 ## Einschränkungen
 Keine vollständige Abdeckung bis 31.12. behauptet. Insbesondere fehlen eine erfolgreiche Extraktion der Hauptkalender-Folgeseiten und vollständige aktuelle Filteransichten für die oben genannten Veranstalter. Die Datumsbereiche 12.–31.12. sind nicht vollständig durch die aktuelle Hauptansicht prüfbar.
+
+
+## GitHub Actions / Pages-Nachprüfung (08:18 CET)
+
+Datencommit: b9c3914ff19b27b54db234a08817d46e1f0d274c.
+- Tournament Data Quality Report: Run 47056979461, SUCCESS.
+- Generate and deploy tournament pages: Run 47056979745, SUCCESS.
+- Alle Deploy-Schritte einschliesslich Upload und Deploy-to-Pages abgeschlossen.
+
+Tatsächliches Artefakt:
+- Artifact ID: 15695645264
+- SHA-256 ZIP: a49bbd2d2b0c04c2bb0884000fbec5f9bc4aac1e2244cbc465dac311b12fbcdc
+- ZIP enthält artifact.tar; beide Ebenen wurden entpackt.
+- 9 Turnier-JSON-Dateien, 2 Cash-Game-JSON-Dateien, 1.011 Turnierdatensätze.
+- Die neun Turnier-JSON-Dateien stimmen bytegenau per Git-Blob-SHA mit den neun Dateien des Datencommits überein.
+- 1.011 Turnierdetailseiten; 17 Veranstalterdetailseiten plus Veranstalterverzeichnis.
+- 1.081 HTML-Dateien insgesamt; 1.077 Sitemap-URLs.
+- Der korrigierte Datensatz Pöstli Donschti Gämbler (10.12.) steht im Artefakt mit 20:15 und CHF 65+15. Die Detailseite enthält Datum, Zeit und Buy-in korrekt.
+- Veranstalterseiten-Zähler aus dem Artefakt stimmen mit den kommenden Datensätzen je Veranstalter überein; 17/17 geprüft.
+
+Live-Verifikation:
+- Direkte Live-Detailseite https://pokerturniere.helveticpoker.ch/turniere/poestli-poker-donschti-gambler-2026-12-10/ lieferte beim Crawler noch TBA statt 20:15.
+- Live-Veranstalterseite https://pokerturniere.helveticpoker.ch/veranstalter/poestli-poker/ zeigt einen älteren Snapshot mit 28 kommenden Turnieren und Startzeit-TBA.
+- Das Artefakt ist aktuell und korrekt; die öffentliche Crawler-Ansicht ist ein alter Cache-/Crawler-Stand. Die Live-Detailseite ist damit noch nicht synchronisiert.
+
+## Finale Einschränkung
+Die Buy-in.info-Hauptansicht ist auf 100 Zeilen bis 11.12. begrenzt. Die direkten Filteraufrufe für Pöstli, Prestige, Grand Casino Luzern und 31.12. waren nicht erreichbar. Eine vollständige Abdeckung aller Anbieter und Termine 12.–31.12. ist nicht bestätigt.
