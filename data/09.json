@@ -17978,7 +17978,7 @@
     "date_start": "2026-12-10",
     "date_end": "2026-12-10",
     "occurrence_date": "2026-12-10",
-    "time": "TBA",
+    "time": "20:15",
     "title": "Donschti Gämbler",
     "subtitle": "",
     "city": "Burgdorf",
@@ -17991,13 +17991,13 @@
     "buy_in": 65,
     "is_freeroll": false,
     "buy_in_label": "CHF 65 + 15",
-    "last_checked": "2026-11-12",
+    "last_checked": "2026-12-03",
     "organizer_url": "https://www.poestli-stadel.ch/",
     "chips": null,
     "slug": "poestli-poker-donschti-gambler-2026-12-10",
     "provider_logo": "",
     "_ord": 736,
-    "source_note": "Buy-in.info current Pöstli Poker organizer overview (https://buy-in.info/tournaments/554) explicitly lists 2026-12-10, \"Donschti Gämbler\", buy-in CHF 65 + 15. The organizer overview does not provide a start time; TBA is retained. Variant is recorded only where explicit in the title; otherwise TBA. Event type is recorded only where explicit in the title; otherwise TBA. Location confirmed by the same overview: Hohengasse 10, 3400 Burgdorf (BE)."
+    "source_note": "Buy-in.info aktuelle Hauptkalenderansicht https://buy-in.info/calendar, geprüft am 2026-12-03, listet ausdrücklich Do 10.12.2026 um 20:15, Pöstli Poker, Donschti Gämbler, CHF 65+15. Die aktuelle Hauptkalenderansicht hat Vorrang vor der älteren Veranstalterübersicht https://buy-in.info/tournaments/554, die keine Startzeit nennt. Variante und Turnierart sind nicht ausdrücklich angegeben und bleiben TBA. Kein Wochenmuster verwendet."
   },
   {
     "id": "24poker-haidy-s-plo-warm-up-2-gtd-2026-12-11",
