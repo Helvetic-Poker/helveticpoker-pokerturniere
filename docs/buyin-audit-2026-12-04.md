@@ -58,7 +58,9 @@ Alle neun data/*.json-Dateien erneut aus main abgerufen und geparst:
 - Die vier zuletzt neu hinzugefügten Seiten (STATION 04.12., Another 29.12. beide und Another 30.12.) enthalten jeweils das korrekte Datum, die Startzeit und den Buy-in.
 
 ## Live-Verifikation und Blocker
-Die Artefaktprüfung bestätigt den Build. Die öffentliche Website muss zusätzlich gegen die neu erzeugten Seiten geprüft werden; ein Cache-/Crawler-Stand kann vom Artefakt abweichen.
+Die öffentliche Websuche liefert weiterhin einen älteren Cache-Snapshot: Basel-Seite zeigt 20 kommende Turniere, darunter das überholte Friday Night Poker XXL am 25.12.; der Stand passt nicht zum aktuellen Artefakt und nicht zur aktuellen Buy-in.info-Schliessungsanzeige. Die neue STATION-Detailseite und eine neue Another-Detailseite waren beim direkten Webabruf nicht erreichbar. Damit ist Live-Synchronität nicht bestätigt; Artefakt und öffentlicher Cache sind ausdrücklich zu unterscheiden.
+
+Tatsächliche Artefaktprüfung (ZIP SHA-256 e7f2e8b0221712be4568ad279cdadfcf42ebb2e0e92776d1d700ce3ba3d45539): 9 Turnier-JSON-Dateien, 1.042 Turnierdatensätze, 17 Veranstalterseiten, 1.042 Turnierdetailseiten; neue Seiten enthalten Datum, Startzeit und Buy-in. Der STATION-Turnierdatensatz und die Detailseite sind enthalten; eine separate STATION-Veranstalterseite wurde im Artefakt nicht gefunden.
 
 Nicht vollständig ausgelesen:
 - Buy-in.info-Hauptkalender-Folgeseiten hinter „…“; die sichtbare Hauptansicht endet am 11.12.2026.
