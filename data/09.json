@@ -23070,5 +23070,30 @@
     "provider_logo": "",
     "_ord": 603,
     "source_note": "Datierte Buy-in.info-Haupt-/Detailansicht listet den konkreten Termin; die Startzeit und/oder Buy-in-Aufteilung wird durch die aktuelle datierte Pokerraum-Veranstalterliste https://www.pokerraum.ch/turniere/-/Pokerhelden%20Liga corroboriert. Keine Uhrzeit aus einem anderen Termin übernommen. Für Airfield ist derzeit keine aktuelle separate Buy-in.info-Veranstalterübersicht erreichbar; Detailtabellen-Konflikte sind im Audit dokumentiert."
+  },
+  {
+    "id": "station-poker-club-the-crazy-8s-biel-bienne-2026-12-04",
+    "date_start": "2026-12-04",
+    "date_end": "2026-12-04",
+    "occurrence_date": "2026-12-04",
+    "time": "20:00",
+    "title": "THE CRAZY 8’S",
+    "subtitle": "",
+    "city": "Biel/Bienne",
+    "canton": "BE",
+    "region": "Bern",
+    "organizer": "STATION Poker Club",
+    "venue": "STATION Poker Club",
+    "variant": "TBA",
+    "event_type": "TBA",
+    "buy_in": 80,
+    "is_freeroll": false,
+    "buy_in_label": "CHF 80 + 20",
+    "last_checked": "2026-12-04",
+    "organizer_url": "https://www.station-poker-club.ch/",
+    "chips": null,
+    "slug": "station-poker-club-the-crazy-8s-biel-bienne-2026-12-04",
+    "provider_logo": "",
+    "source_note": "Buy-in.info Hauptkalender https://buy-in.info/calendar, geprüft am 04.12.2026: Fr 04.12.26, 20:00, STATION Poker Club, THE CRAZY 8’S, CHF 80+20. Stadt Biel/Bienne und Veranstalter-URL aus vorhandenen STATION-Poker-Club-Datensätzen übernommen; Variante und Turnierart nicht in der Kalenderzeile genannt und deshalb TBA."
   }
 ]
