@@ -55,7 +55,7 @@ Alle neun data/*.json-Dateien erneut aus main abgerufen und geparst:
 - Tatsächlich heruntergeladenes ZIP und enthaltenes artifact.tar geprüft.
 - Artefakt enthält neun Turnier-JSON-Dateien mit insgesamt 1.042 Datensätzen, 17 Veranstalterseiten und 1.042 Turnierdetailseiten.
 - Keine doppelten IDs/Slugs im Artefakt.
-- Die vier zuletzt neu hinzugefügten Seiten (STATION 04.12., Another 29.12. beide und Another 30.12.) enthalten jeweils das korrekte Datum, die Startzeit und den Buy-in.
+- Alle 32 in diesem Abgleich neu hinzugefügten Turnierdetailseiten sind im Artefakt vorhanden; Datum, Startzeit und Buy-in wurden auf allen 32 Seiten gegen den jeweiligen JSON-Datensatz geprüft.
 
 ## Live-Verifikation und Blocker
 Die öffentliche Websuche liefert weiterhin einen älteren Cache-Snapshot: Basel-Seite zeigt 20 kommende Turniere, darunter das überholte Friday Night Poker XXL am 25.12.; der Stand passt nicht zum aktuellen Artefakt und nicht zur aktuellen Buy-in.info-Schliessungsanzeige. Die neue STATION-Detailseite und eine neue Another-Detailseite waren beim direkten Webabruf nicht erreichbar. Damit ist Live-Synchronität nicht bestätigt; Artefakt und öffentlicher Cache sind ausdrücklich zu unterscheiden.
