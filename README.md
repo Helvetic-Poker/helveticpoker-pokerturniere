@@ -154,3 +154,12 @@ Details: [Tagesaudit 15.11.2026 – Nachprüfung](docs/buyin-audit-2026-11-15-fo
 - Die Hauptkalender-Paginierung und mehrere Veranstaltermonate bleiben offen; eine vollständige Abdeckung bis 31.12.2026 wird nicht behauptet.
 
 Details: [Tagesaudit 20.11.2026](docs/buyin-audit-2026-11-20.md).
+
+
+## Quellenabgleich 04.12.2026 – Buy-in.info
+- Hauptkalender: 100 sichtbare Zeilen bis 11.12.; 2 Cash Games und 1 geschlossener Platzhalter ausgeschlossen, 97 gültige Turnierlistings.
+- Ergänzt: 32 explizit datierte Turniere (1 STATION Poker Club, 31 Another Poker Basel über die beiden Aktualisierungsschritte). Ein veralteter Another-Poker-Turnierdatensatz vom 25.12. wurde nach aktueller Schliessungsanzeige und offizieller Veranstalterübersicht als Konflikt dokumentiert und entfernt.
+- Bestand: 1.042 Turnierdatensätze in neun JSON-Dateien; JSON-Syntax, doppelte IDs/Slugs und semantische Dubletten: 0.
+- Quality Report und Pages-Deploy: SUCCESS. Pages-Artefakt ID 15820138110 heruntergeladen und geprüft: 9 Turnier-JSON-Dateien, 17 Veranstalterseiten, 1.042 Turnierdetailseiten.
+- Hauptkalender-Folgeseiten hinter „…“ und mehrere Veranstalterfilter bleiben offen; keine vollständige Abdeckungsbehauptung bis 31.12.2026.
+- Details: [Tagesaudit 04.12.2026](docs/buyin-audit-2026-12-04.md).
