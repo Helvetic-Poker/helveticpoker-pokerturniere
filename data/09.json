@@ -24087,7 +24087,7 @@
     "region": "Graubünden",
     "organizer": "HSOP Helvetic Series of Poker",
     "venue": "Haus Löwen (HSOP Pokerlokal)",
-    "variant": "TBA",
+    "variant": "NLH",
     "event_type": "Freezeout",
     "buy_in": 120,
     "is_freeroll": false,
@@ -24097,7 +24097,7 @@
     "chips": null,
     "slug": "hsop-freezeout-turnier-zizers-2026-12-11",
     "provider_logo": "",
-    "source_note": "Buy-in.info aktuelle Hauptkalenderansicht https://buy-in.info/calendar, abgerufen am 09.12.2026: Fr 11.12.26, 19:00, HSOP Helvetic Series of Poker, FREEZEOUT TURNIER, CHF 120+30. Stadt/Spielstätte aus bestehendem HSOP-Datensatz; Variante nicht ausgewiesen, daher TBA."
+    "source_note": "Buy-in.info Hauptkalender https://buy-in.info/calendar, abgerufen am 09.12.2026: Fr 11.12.26, 19:00, HSOP Helvetic Series of Poker, FREEZEOUT TURNIER, CHF 120+30. Offizielle HSOP-Turnierkalenderseite https://hsop.ch/turnierkalender/ bestätigt für Zizers am 11.12.2026 Hold’em No Limit, Freezeout, Buy-in CHF 120+30 und Turnierstart 19:00."
   },
   {
     "id": "prestige-freeroll-2x-350er-pp-ticket-2026-12-12",
