@@ -24150,5 +24150,29 @@
     "provider_logo": "",
     "_ord": 771,
     "source_note": "Buy-in.info aktuelle Hauptkalenderansicht https://buy-in.info/calendar, abgerufen am 09.12.2026: Di 15.12.26, 19:00, AZ Poker Club Bern, Dienstag Special ReBuy Monster Stack, CHF 50+15. Variante/Turnierart aus dem identischen Veranstaltertermin am 08.12. nicht ungeprüft fortgeschrieben; Titel weist ReBuy aus, Variante bleibt wie vorhandener Termin NLH."
+  },
+  {
+    "id": "house-of-cards-lucky-friday-bounty-2026-12-11",
+    "date_start": "2026-12-11",
+    "date_end": "2026-12-11",
+    "occurrence_date": "2026-12-11",
+    "time": "19:00",
+    "title": "House of Cards - Lucky Friday Bounty",
+    "subtitle": "",
+    "city": "Gisikon",
+    "canton": "LU",
+    "region": "Luzern",
+    "organizer": "House of Cards Luzern",
+    "venue": "House of Cards Luzern",
+    "variant": "TBA",
+    "event_type": "Bounty",
+    "buy_in": 120,
+    "is_freeroll": false,
+    "buy_in_label": "CHF 120 + 30 + 35",
+    "last_checked": "2026-12-10",
+    "organizer_url": "https://bellyvibes.ch/house-of-cards/",
+    "chips": null,
+    "provider_logo": "",
+    "source_note": "Buy-in.info current main calendar https://buy-in.info/calendar, checked 2026-12-10: Fri 11.12.26, 19:00, House of Cards Luzern, House of Cards - Lucky Friday Bounty, CHF 120+30+35. Variant not published in the calendar row and remains TBA; Bounty is explicit in the title. City/venue from existing House of Cards records. No recurring schedule extrapolation."
   }
 ]
