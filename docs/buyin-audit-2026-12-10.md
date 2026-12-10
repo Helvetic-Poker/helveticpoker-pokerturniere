@@ -35,3 +35,15 @@
 - Capital Poker Club: https://buy-in.info/calendar?forganizer=493
 - Another Poker Basel: https://buy-in.info/calendar?forganizer=226
 - Munot Poker: https://buy-in.info/tournaments/558
+
+## GitHub Actions und Pages-Verifikation
+- Datencommit: 2f84e351f2f5e5fd4adf929cc18cc67c5817a92f2 (neuer Slug ergänzt).
+- Quality Report: SUCCESS, Run https://github.com/Helvetic-Poker/helveticpoker-pokerturniere/actions/runs/48499026387.
+- Pages Deploy: SUCCESS, Run https://github.com/Helvetic-Poker/helveticpoker-pokerturniere/actions/runs/48499026473.
+- Tatsächliches Artefakt: https://github.com/Helvetic-Poker/helveticpoker-pokerturniere/actions/runs/48499026473/artifacts/16380305408
+- ZIP-SHA-256: 19445473f784b51abf7585d67ff656b02a43b070ebd7f3813322aef4ac3ef2b5.
+- Artefakt entpackt: 9 Turnier-JSON-Dateien (1.055 Datensätze), 2 Cash-Game-JSON-Dateien, 1.055 Turnierdetailseiten, 15 Veranstalterseiten, 1.123 HTML-Dateien, 1.119 Sitemap-URLs.
+- Neue Detailseite einzeln im Artefakt geprüft: `turniere/house-of-cards-lucky-friday-bounty-2026-12-11/index.html`; Datum 11.12.2026, 19:00, CHF 120 + 30 + 35.
+- Veranstalterseite House of Cards zeigt 7 kommende Turniere und listet den neuen Termin.
+- Live-Detailseite erfolgreich abgerufen: https://pokerturniere.helveticpoker.ch/turniere/house-of-cards-lucky-friday-bounty-2026-12-11/ (11.12.2026, 19:00, CHF 120 + 30 + 35).
+- Die heute gelieferte aktuelle Kalender-Suchansicht enthält den House-of-Cards-Termin am 11.12.; der separat geöffnete HTML-Hauptkalender-Snapshot (Crawl vom Vortag) liess ihn noch aus. Wegen des jüngeren heutigen Hauptkalender-Suchergebnisses wurde die neuere Ansicht verwendet; Cache-/Index-Differenz dokumentiert.
