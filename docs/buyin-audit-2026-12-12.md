@@ -37,3 +37,11 @@ Keine Termine wurden aus Wochenmustern abgeleitet. Unbelegte Varianten bleiben T
 - Der vollständige Kalenderexport aller Schweizer Anbieter ist nicht nachgewiesen.
 
 **Keine Vollständigkeitsbehauptung:** Die Abdeckung bis 31.12.2026 bleibt offen.
+
+## Nachprüfung Veranstalterfilter Prestige Poker (12.12.2026)
+Die aktuelle Veranstalteransicht https://buy-in.info/calendar?forganizer=189 lieferte zusätzlich drei explizite, im Bestand fehlende Einzeltermine:
+- 26.12.2026, 17:00, Freeroll - 17:00. 2x 245er PP Ticket, CHF 0+25.
+- 28.12.2026, 18:00, Monthly NLH Freezeout 250er, CHF 250+45.
+- 28.12.2026, 20:30, Monday 28. Dez 50er, CHF 50+20.
+
+Diese drei Einträge wurden ebenfalls in data/09.json ergänzt. Variante/Turnierart bleiben nur dort TBA, wo der Veranstaltereintrag keine Angabe macht. Gesamtänderung dieses Laufs: 5 neue Turniere, 5 Startzeitkorrekturen und 1 Titel-/Veranstalterkorrektur.
