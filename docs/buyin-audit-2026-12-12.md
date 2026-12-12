@@ -45,3 +45,6 @@ Die aktuelle Veranstalteransicht https://buy-in.info/calendar?forganizer=189 lie
 - 28.12.2026, 20:30, Monday 28. Dez 50er, CHF 50+20.
 
 Diese drei Einträge wurden ebenfalls in data/09.json ergänzt. Variante/Turnierart bleiben nur dort TBA, wo der Veranstaltereintrag keine Angabe macht. Gesamtänderung dieses Laufs: 5 neue Turniere, 5 Startzeitkorrekturen und 1 Titel-/Veranstalterkorrektur.
+
+## Nachprüfung Capital Poker Club
+Die aktuelle Capital-Veranstalterdetailübersicht https://buy-in.info/tournament/117602 listet zusätzlich für Mo 28.12.2026 CPC MONSTERSTACK MONDAY 65+20.-, CHF 65+20. Der konkrete Termin wurde ergänzt; Start 19:00 aus der expliziten Veranstalterterminzeile.
