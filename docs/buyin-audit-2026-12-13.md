@@ -40,3 +40,14 @@ All nine data/*.json files were fetched from main and parsed. Event IDs and slug
 
 ## Deployment verification
 Deployment is triggered by the data commit. Workflow result, generated Pages artifact, and live-site verification are to be appended after those checks complete.
+
+## Deployment and artifact verification (completed 2026-12-13)
+- Data commit: https://github.com/Helvetic-Poker/helveticpoker-pokerturniere/commit/4c84de7ad913920c6b75331d12ddce4e0b3799f5
+- Tournament data quality workflow: SUCCESS, run 49079608630.
+- Pages generation/deployment workflow: SUCCESS, run 49079608619.
+- Pages artifact: https://github.com/Helvetic-Poker/helveticpoker-pokerturniere/actions/runs/49079608619/artifacts/16661871814
+- Artifact SHA-256: b0d253289a2d56de212cda9757c754854087a48b724082afec7d36a5cdf18ddb.
+- Downloaded ZIP and inspected embedded TAR: nine tournament JSON files (1,067 records total), two cash-game JSON files, 1,067 tournament detail pages, 18 organizer pages, 1,138 HTML files overall.
+- The three new detail pages for 17.12 and 19.12 were present. Their generated Event JSON-LD contained the correct dates, times and buy-in descriptions.
+- Live homepage fetch still showed 12.12.2026 and 0 tournaments for “Heute”; direct crawler fetches of the three new detail pages failed. Treat this as a stale/incomplete public crawler view, not as evidence that the Pages deployment failed.
+- Pagination blocker: the visible main calendar contained 100 rows and ended at 18.12.2026; page=2 and direct date filters for 19.12.2026 were inaccessible. Organizer filters gave partial later-December coverage, not an exhaustive national export.
