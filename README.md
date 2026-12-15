@@ -3,11 +3,11 @@
 Zentraler Kalender der Schweizer Pokerszene.
 
 ## Aktueller Stand
-- Datenstand: 05.12.2026
+- Datenstand: 15.12.2026
 - Zeitraum im Datenbestand: Oktober 2026 bis mindestens Dezember 2026
-- **1.044 Turnierdatensätze** in 9 Turnierdateien unter `data/` (zusätzlich 2 separate Cash-Game-Dateien)
-- **287 Datensätze** vom 05.12.2026 bis 31.12.2026
-- Letzter Buy-in.info-Abgleich: 05.12.2026 – [Tagesaudit](docs/buyin-audit-2026-12-05.md); 82 eindeutige aktive Turnierlistings ab heute in der erreichbaren Hauptkalenderansicht; zwei fehlende Turniere ergänzt; keine Vollständigkeitsbehauptung
+- **1.074 Turnierdatensätze** in 9 Turnierdateien unter `data/` (zusätzlich 2 separate Cash-Game-Dateien)
+- **181 Datensätze** vom 15.12.2026 bis 31.12.2026
+- Letzter Buy-in.info-Abgleich: 15.12.2026 – [Tagesaudit](docs/buyin-audit-2026-12-15.md); 22 eindeutige aktive Turnierlistings in den konkret ausgewerteten Hauptkalenderzeilen vom 15.–16.12.; ein abweichender Titel nach aktueller Hauptkalenderansicht korrigiert; keine Vollständigkeitsbehauptung bis 31.12.
 - Filter: Heute, Morgen, Wochenende, Monat, Region, Buy-in, Variante, Turnierart, Veranstalter und Suche
 - Mobile-first Darstellung
 
