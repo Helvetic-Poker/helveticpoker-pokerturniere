@@ -46,5 +46,8 @@ Ergebnis der dateiübergreifenden Prüfung:
 - Es wird ausdrücklich keine vollständige Abdeckung bis 31.12.2026 behauptet.
 
 ## Commits
-- Datenkorrektur: siehe Commit-Link im Tagesbericht bzw. GitHub-Historie von main.
+- Datenkorrektur Titel: [c9f1e6d](https://github.com/Helvetic-Poker/helveticpoker-pokerturniere/commit/c9f1e6daa36edbb1cb710bd26c036c9d3d6d0560).
+- `last_checked` auf 2026-12-15 aktualisiert: [c67a7d9](https://github.com/Helvetic-Poker/helveticpoker-pokerturniere/commit/c67a7d9645395f349095eca06919f94690aa7b15).
+- Tagesaudit angelegt: [61b4159](https://github.com/Helvetic-Poker/helveticpoker-pokerturniere/commit/61b415925c988f29ea66b077855115b3918bb02c); README aktualisiert: [43f00f5](https://github.com/Helvetic-Poker/helveticpoker-pokerturniere/commit/43f00f51654621981e4a31a727beeb41ad710ae8).
+- Qualitätsworkflow [49489750696](https://github.com/Helvetic-Poker/helveticpoker-pokerturniere/actions/runs/49489750696) und Pages-Deploy [49489750689](https://github.com/Helvetic-Poker/helveticpoker-pokerturniere/actions/runs/49489750689) für den inhaltlichen Datencommit erfolgreich. Der letzte `last_checked`-Metadatencommit c67a7d9 kam nach dem Build; dafür wurde in diesem Lauf kein separater neuer Workflowlauf zurückgegeben.
 - Keine unbelegten Turniere oder Uhrzeiten wurden erzeugt. Cash Games wurden ausgeschlossen.
