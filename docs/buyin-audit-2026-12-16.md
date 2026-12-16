@@ -9,8 +9,7 @@
 Die aktuellen Hauptkalender-Suchergebnisse bestätigen die Einträge vom 16.–21.12. Die drei Veranstalterfilter liefern zusätzliche datierte Einträge bis 30.12. Die Kalenderansichten überschneiden sich; ihre Zeilen dürfen nicht als zusätzliche eindeutige Turniere addiert werden.
 
 ## Änderungen
-Neu ergänzt (7):
-- 16.12. 19:00 – House of Cards Luzern, House of Cards - Lucky Wednesday, CHF 60+20.
+Neu ergänzt (6):
 - 18.12. 22:30 – Another Poker Basel, Time Poker Tournament PL Omaha 4 Card, CHF 100+30.
 - 20.12. 15:00 – STATION Poker Club, Sunday Friends, CHF 75+25.
 - 20.12. 19:00 – Another Poker Basel, Big Fish, CHF 50+20.
@@ -18,7 +17,7 @@ Neu ergänzt (7):
 - 21.12. 19:00 – STATION Poker Club, LEAGUE PRO TEAM SWISS 2, CHF 70+35.
 - 21.12. 19:00 – HSOP Helvetic Series of Poker, HSOP GRAUBÜNDEN, CHF 95+25.
 
-Die sieben Ergänzungen verteilen sich auf zwei Datencommits; sechs wurden im ersten und der House-of-Cards-Termin im Folgecommit geschrieben.
+House of Cards - Lucky Wednesday (16.12., 19:00, CHF 60+20) war bereits in data/08.json vorhanden. Ein zunächst angelegter zweiter Datensatz in data/09.json wurde entfernt; der vorhandene Eintrag wurde mit last_checked 2026-12-16 aktualisiert. Damit bleibt das Event genau einmal enthalten.
 
 Korrigierte Startzeiten (4):
 - 20.12. FOIF DRÜ Freeroll: TBA → 14:30.
@@ -30,7 +29,8 @@ Die 16.12.-Hauptkalenderansicht bestätigt zusätzlich 19:00 House of Cards - Lu
 
 ## GitHub
 - Datencommit 1: dcf198786c658d9f7c243c4a7ebe0bfd3223acb0
-- Datencommit 2: b613550c3502bc7827be45446d7158ed1a7cf587
+- Bereinigung der versehentlichen House-of-Cards-Dublette: 0f427946b5e18fbe6d0db520095851612b70fc95
+- Aktualisierung des vorhandenen House-of-Cards-Datensatzes: a4f68b3b25cb2247c09750ed3c38e7f179df0630
 - Betroffene Turnierdatei: data/09.json
 
 ## Grenzen
