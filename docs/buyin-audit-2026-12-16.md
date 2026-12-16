@@ -9,15 +9,16 @@
 Die aktuellen Hauptkalender-Suchergebnisse bestätigen die Einträge vom 16.–21.12. Die drei Veranstalterfilter liefern zusätzliche datierte Einträge bis 30.12. Die Kalenderansichten überschneiden sich; ihre Zeilen dürfen nicht als zusätzliche eindeutige Turniere addiert werden.
 
 ## Änderungen
-Neu ergänzt (6):
+Neu ergänzt (7):
 - 18.12. 22:30 – Another Poker Basel, Time Poker Tournament PL Omaha 4 Card, CHF 100+30.
+- 19.12. 18:40 – Another Poker Basel, Hyper Turbo Satellite King of Freezeout, CHF 24+6.
 - 20.12. 15:00 – STATION Poker Club, Sunday Friends, CHF 75+25.
 - 20.12. 19:00 – Another Poker Basel, Big Fish, CHF 50+20.
 - 21.12. 18:30 – FOIF DRÜ EFFRETIKON, BIG-BOUNTY-TURNIER / FREEZEOUT, CHF 150+150+45.
 - 21.12. 19:00 – STATION Poker Club, LEAGUE PRO TEAM SWISS 2, CHF 70+35.
 - 21.12. 19:00 – HSOP Helvetic Series of Poker, HSOP GRAUBÜNDEN, CHF 95+25.
 
-House of Cards - Lucky Wednesday (16.12., 19:00, CHF 60+20) war bereits in data/08.json vorhanden. Ein zunächst angelegter zweiter Datensatz in data/09.json wurde entfernt; der vorhandene Eintrag wurde mit last_checked 2026-12-16 aktualisiert. Damit bleibt das Event genau einmal enthalten.
+House of Cards - Lucky Wednesday (16.12., 19:00, CHF 60+20) war bereits in data/08.json vorhanden. Ein zunächst angelegter zweiter Datensatz in data/09.json wurde entfernt; der vorhandene Eintrag wurde mit last_checked 2026-12-16 aktualisiert. Damit bleibt das Event genau einmal enthalten. Die 19.12.-Hyper-Turbo-Satellite-Zeile wurde zusätzlich beim Abgleich des Another-Poker-Veranstalterfilters entdeckt und ergänzt.
 
 Korrigierte Startzeiten (4):
 - 20.12. FOIF DRÜ Freeroll: TBA → 14:30.
@@ -31,6 +32,7 @@ Die 16.12.-Hauptkalenderansicht bestätigt zusätzlich 19:00 House of Cards - Lu
 - Datencommit 1: dcf198786c658d9f7c243c4a7ebe0bfd3223acb0
 - Bereinigung der versehentlichen House-of-Cards-Dublette: 0f427946b5e18fbe6d0db520095851612b70fc95
 - Aktualisierung des vorhandenen House-of-Cards-Datensatzes: a4f68b3b25cb2247c09750ed3c38e7f179df0630
+- Ergänzung Another Poker Hyper Turbo Satellite 19.12.: 65901daf0b2093783e5e2d0b878d2aa00e09d46f
 - Betroffene Turnierdatei: data/09.json
 
 ## Grenzen
