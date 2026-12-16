@@ -242,11 +242,11 @@
     "buy_in": 60,
     "is_freeroll": false,
     "buy_in_label": "CHF 60 + 20",
-    "last_checked": "2026-11-13",
+    "last_checked": "2026-12-16",
     "organizer_url": "https://bellyvibes.ch/house-of-cards/",
     "chips": null,
     "slug": "house-of-cards-lucky-wednesday-2026-12-16",
     "provider_logo": "",
-    "source_note": "Buy-in.info current House of Cards organizer overview https://buy-in.info/tournaments/570 explicitly lists 2026-12-16, “House of Cards - Lucky Wednesday”, and CHF 60 + 20; that detail overview does not publish variant or tournament type, so both are TBA. The separate date-filtered Buy-in.info calendar view https://buy-in.info/calendar?forganizer=570 explicitly lists this exact date at 19:00. For 2026-11-15 and 2026-11-18 the current main calendar also confirms the same time. For later dates the filter snapshot is indexed as crawled two weeks ago; no conflicting newer main-calendar row was accessible because the main view ends at 2026-11-21. The time is taken from the dated filter row, not inferred from a weekly pattern."
+    "source_note": "Buy-in.info current House of Cards organizer overview https://buy-in.info/tournaments/570 explicitly lists 2026-12-16, “House of Cards - Lucky Wednesday”, and CHF 60 + 20; that detail overview does not publish variant or tournament type, so both are TBA. The separate date-filtered Buy-in.info calendar view https://buy-in.info/calendar?forganizer=570 explicitly lists this exact date at 19:00. For 2026-11-15 and 2026-11-18 the current main calendar also confirms the same time. For later dates the filter snapshot is indexed as crawled two weeks ago; no conflicting newer main-calendar row was accessible because the main view ends at 2026-11-21. The time is taken from the dated filter row, not inferred from a weekly pattern. Rechecked against current Buy-in.info main calendar on 2026-12-16; exact 19:00 start confirmed."
   }
 ]
