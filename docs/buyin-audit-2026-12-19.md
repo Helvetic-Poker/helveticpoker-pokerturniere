@@ -48,3 +48,15 @@ Vor Änderung: keine doppelten IDs, keine doppelten Slugs, keine doppelten seman
 - Die Live-Website und das Pages-Artefakt müssen nach dem GitHub-Workflow separat geprüft werden.
 
 **Abdeckungsstatus: unvollständig.** Es wird ausdrücklich keine vollständige Abdeckung aller Schweizer Buy-in.info-Turniere bis 31.12.2026 behauptet.
+
+
+## Deployment- und Artefaktprüfung (nachgelagert)
+- Datencommit: https://github.com/Helvetic-Poker/helveticpoker-pokerturniere/commit/fe95900d6f3c28b5e0a51f10132fff5d2b46a0b2
+- Pages-Workflow: https://github.com/Helvetic-Poker/helveticpoker-pokerturniere/actions/runs/50458511398 — SUCCESS.
+- Job-Schritte: Seitengenerierung, Upload des Pages-Artefakts und Deploy jeweils SUCCESS.
+- Artefakt-ID: 17298370261; ZIP heruntergeladen und TAR entpackt.
+- SHA-256 des ZIP: 59d5ead8cf8cd572e352ecb0739e04300bafc8363935f91f1034b409fead5958
+- Artefakt enthält 9 Turnier-JSON-Dateien, 2 Cash-Game-JSON-Dateien, 1.092 Turnierdatensätze, 1.092 Turnierdetailseiten und 17 Veranstalterdetailseiten.
+- Alle drei korrigierten Turnierdetailseiten im Artefakt einzeln geprüft; Startzeiten und Buy-ins stimmen mit den JSON-Daten überein.
+- Artefaktweite Prüfung: 1.092 Einträge, 1.092 eindeutige IDs, 1.092 eindeutige Slugs, 1.092 eindeutige semantische Schlüssel.
+- Öffentliche Startseite zeigt den 19.12.-Datenstand. Die öffentlichen Detailseiten für die drei korrigierten Termine liefern im Web-Crawler noch den älteren Cache-Stand mit TBA. Artefakt und Live-Crawler sind deshalb getrennt zu bewerten.
