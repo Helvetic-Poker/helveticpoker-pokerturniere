@@ -23544,7 +23544,7 @@
     "date_start": "2026-12-26",
     "date_end": "2026-12-26",
     "occurrence_date": "2026-12-26",
-    "time": "18:30",
+    "time": "19:00",
     "title": "Saturday Poker Grind",
     "subtitle": "",
     "city": "Basel",
@@ -23557,12 +23557,12 @@
     "buy_in": 100,
     "is_freeroll": false,
     "buy_in_label": "CHF 100 + 30",
-    "last_checked": "2026-12-04",
+    "last_checked": "2026-12-21",
     "organizer_url": "https://anotherpoker.ch/",
     "chips": null,
     "slug": "another-poker-basel-saturdaypokergrind-2026-12-26",
     "provider_logo": "",
-    "source_note": "Buy-in.info aktuelle Veranstalter-Kalenderansicht https://buy-in.info/calendar?forganizer=226, abgerufen am 04.12.2026. 2026-12-26 18:30, Another Poker Basel, Saturday Poker Grind, CHF 100 + 30. Variant/Turnierart nur übernommen, soweit im Titel ausdrücklich genannt; sonst TBA."
+    "source_note": "Buy-in.info current main calendar https://buy-in.info/calendar, checked 2026-12-21, explicitly lists Saturday Poker Grind on 2026-12-26 at 19:00 with buy-in CHF 100 + 30. The current main-calendar row takes precedence over older organizer/detail-page listings."
   },
   {
     "id": "foif-drue-effretikon-foif-dru-saturday-night-150k-2026-12-26",
