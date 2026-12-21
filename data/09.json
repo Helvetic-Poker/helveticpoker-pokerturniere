@@ -25288,31 +25288,5 @@
     "provider_logo": "",
     "source_note": "Buy-in.info current main calendar https://buy-in.info/calendar, checked 2026-12-21, explicitly lists *Foif Drü* #BIG-BOUNTY-TURNIER # FREEZEOUT on 2026-12-28 at 18:30 with buy-in CHF 150 + 150 + 45. Variant is not separately specified; TBA retained.",
     "_ord": 927
-  },
-  {
-    "id": "prestige-omaha-hilo-plo8-2026-12-22",
-    "date_start": "2026-12-22",
-    "date_end": "2026-12-22",
-    "occurrence_date": "2026-12-22",
-    "time": "18:30",
-    "title": "Omaha HiLo (PLO8)",
-    "subtitle": "",
-    "city": "Dietlikon",
-    "canton": "ZH",
-    "region": "Zürich",
-    "organizer": "Prestige Poker Dietlikon",
-    "venue": "Prestige Poker Dietlikon",
-    "variant": "PLO8",
-    "event_type": "TBA",
-    "buy_in": 50,
-    "is_freeroll": false,
-    "buy_in_label": "CHF 50 + 20",
-    "last_checked": "2026-12-21",
-    "organizer_url": "https://www.prestige-poker.ch/",
-    "chips": null,
-    "slug": "prestige-omaha-hilo-plo8-2026-12-22",
-    "provider_logo": "",
-    "_ord": 928,
-    "source_note": "Buy-in.info current calendar search view https://buy-in.info/calendar?origin=searchch, checked 2026-12-21, explicitly lists 2026-12-22 at 18:30, Prestige Poker Dietlikon, “Omaha HiLo (PLO8)”, buy-in CHF 50 + 20. The title explicitly identifies the PLO8 variant; no other format details inferred."
   }
 ]
