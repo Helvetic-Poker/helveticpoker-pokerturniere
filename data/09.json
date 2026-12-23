@@ -24173,17 +24173,17 @@
     "region": "Nordwestschweiz",
     "organizer": "Another Poker Basel",
     "venue": "Another Poker Basel",
-    "variant": "TBA",
-    "event_type": "TBA",
-    "buy_in": 100,
+    "variant": "NLH",
+    "event_type": "Freezeout",
+    "buy_in": 200,
     "is_freeroll": false,
-    "buy_in_label": "CHF 100 + 30",
+    "buy_in_label": "CHF 200 + 45",
     "last_checked": "2026-12-14",
     "organizer_url": "https://anotherpoker.ch/",
     "chips": null,
     "slug": "another-poker-basel-nl-holdem-small-stack-freezeout-60k-20-min-2026-12-28",
     "provider_logo": "",
-    "source_note": "Titel gemäss aktueller Buy-in.info-Hauptkalenderansicht vom 23.12.2026."
+    "source_note": "Titel, Turnierart und Buy-in gemäss aktueller Buy-in.info-Hauptkalenderansicht vom 23.12.2026."
   },
   {
     "id": "prestige-monday-28-dez-50er-20-30-2026-12-28",
