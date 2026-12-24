@@ -23781,13 +23781,13 @@
     "buy_in": 50,
     "is_freeroll": false,
     "buy_in_label": "CHF 50 + 20",
-    "last_checked": "2026-12-02",
+    "last_checked": "2026-12-24",
     "organizer_url": "https://www.prestige-poker.ch/",
     "chips": null,
     "slug": "prestige-sviten-special-16-30-2026-12-26",
     "provider_logo": "",
     "_ord": 918,
-    "source_note": "Buy-in.info current date-filtered organizer calendar https://buy-in.info/calendar?forganizer=189, checked 2026-12-02, explicitly lists 2026-12-26 at 16:30, Prestige Poker Dietlikon, “Sviten Special - 16:30”, CHF 50 + 20. Added from the dated current organizer listing; no weekly-pattern inference."
+    "source_note": "Quellenkonflikt geprüft 2026-12-24: datierte ältere Buy-in.info-Veranstalteransicht vom 2026-12-02 listete am 2026-12-26 um 16:30 „Sviten Special“ mit CHF 50 + 20. Die aktuelle Hauptkalenderansicht und die aktuelle Prestige-Veranstalterübersicht (https://buy-in.info/calendar?forganizer=189; ergänzend https://buy-in.info/tournament/118058) führen diesen Termin nicht mehr auf. Keine offizielle Absage bestätigt; Eintrag vorsorglich beibehalten, nicht als aktuell bestätigte Hauptkalenderzeile gezählt."
   },
   {
     "id": "prestige-freeroll-2x-245er-pp-ticket-2026-12-26",
@@ -25453,13 +25453,13 @@
     "buy_in": 0,
     "is_freeroll": true,
     "buy_in_label": "CHF 0 + 25",
-    "last_checked": "2026-11-04",
+    "last_checked": "2026-12-24",
     "organizer_url": "https://www.foifdrue.ch/",
     "chips": null,
     "slug": "foif-drue-effretikon-foif-dru-freeroll-2026-12-31",
     "provider_logo": "",
     "_ord": 601,
-    "source_note": "Buy-in.info organizer overview explicitly lists this date/title/buy-in but does not publish a date-specific start time; no weekly-pattern time was extrapolated, so TBA is used."
+    "source_note": "Quellenkonflikt geprüft 2026-12-24: ältere Buy-in.info-Veranstalterübersicht (Stand 2026-11-04) listete diesen Termin ausdrücklich mit CHF 0 + 25, jedoch ohne Startzeit (TBA). Die aktuelle Hauptkalenderansicht und die aktuelle Foif-Drü-Detailübersicht https://buy-in.info/tournament/117666 listen für 2026-12-31 nur Silvester Deepstack und Time Challenge. Keine offizielle Absage für dieses frühere Listing gefunden; Datensatz vorsorglich beibehalten, TBA beibehalten, nicht als aktuell bestätigte Hauptkalenderzeile gezählt."
   },
   {
     "id": "foif-drue-effretikon-foif-dru-happy-thursday-neu-mit-add-on-2026-12-31",
@@ -25479,13 +25479,13 @@
     "buy_in": 60,
     "is_freeroll": false,
     "buy_in_label": "CHF 60 + 20",
-    "last_checked": "2026-11-04",
+    "last_checked": "2026-12-24",
     "organizer_url": "https://www.foifdrue.ch/",
     "chips": null,
     "slug": "foif-drue-effretikon-foif-dru-happy-thursday-neu-mit-add-on-2026-12-31",
     "provider_logo": "",
     "_ord": 602,
-    "source_note": "Buy-in.info organizer overview explicitly lists this date/title/buy-in but does not publish a date-specific start time; no weekly-pattern time was extrapolated, so TBA is used."
+    "source_note": "Quellenkonflikt geprüft 2026-12-24: ältere Buy-in.info-Veranstalterübersicht (Stand 2026-11-04) listete diesen Termin ausdrücklich mit CHF 60 + 20, jedoch ohne Startzeit (TBA). Die aktuelle Hauptkalenderansicht und die aktuelle Foif-Drü-Detailübersicht https://buy-in.info/tournament/117666 listen für 2026-12-31 nur Silvester Deepstack und Time Challenge. Keine offizielle Absage für dieses frühere Listing gefunden; Datensatz vorsorglich beibehalten, TBA beibehalten, nicht als aktuell bestätigte Hauptkalenderzeile gezählt."
   },
   {
     "id": "pokerhelden-roschel-s-painapel-wilderswil-2027-02-13",
