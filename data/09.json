@@ -24673,7 +24673,7 @@
     "date_end": "2026-12-28",
     "occurrence_date": "2026-12-28",
     "time": "19:00",
-    "title": "NL Holdem Small Stack Freezeout 60K / 20 Min.",
+    "title": "NL Holdem Freezeout 60K / 20 Min. / BB Ante",
     "subtitle": "",
     "city": "Basel",
     "canton": "BS",
@@ -24685,12 +24685,12 @@
     "buy_in": 200,
     "is_freeroll": false,
     "buy_in_label": "CHF 200 + 45",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-25",
     "organizer_url": "https://anotherpoker.ch/",
     "chips": null,
     "slug": "another-poker-basel-nl-holdem-small-stack-freezeout-60k-20-min-2026-12-28",
     "provider_logo": "",
-    "source_note": "Titel, Turnierart und Buy-in gemäss aktueller Buy-in.info-Hauptkalenderansicht vom 23.12.2026."
+    "source_note": "Aktuelle Buy-in.info-Hauptkalenderansicht https://buy-in.info/calendar?origin=searchch, geprüft 25.12.2026: Mo 28.12.26, 19:00, NL Holdem Freezeout 60K / 20 Min. / BB Ante, CHF 200+45. Die aktuelle Hauptkalenderansicht hat Vorrang vor älteren Veranstalter-/Detailtabellen."
   },
   {
     "id": "munot-poker-schaffhausen-special-bounty-100k-10k-2026-12-28",
