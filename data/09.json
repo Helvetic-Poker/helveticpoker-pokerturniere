@@ -25512,5 +25512,30 @@
     "provider_logo": "",
     "_ord": 603,
     "source_note": "Datierte Buy-in.info-Haupt-/Detailansicht listet den konkreten Termin; die Startzeit und/oder Buy-in-Aufteilung wird durch die aktuelle datierte Pokerraum-Veranstalterliste https://www.pokerraum.ch/turniere/-/Pokerhelden%20Liga corroboriert. Keine Uhrzeit aus einem anderen Termin übernommen. Für Airfield ist derzeit keine aktuelle separate Buy-in.info-Veranstalterübersicht erreichbar; Detailtabellen-Konflikte sind im Audit dokumentiert."
+  },
+  {
+    "id": "station-super-bomb-pot-edition-add-on-biel-2026-12-30",
+    "date_start": "2026-12-30",
+    "date_end": "2026-12-30",
+    "occurrence_date": "2026-12-30",
+    "time": "19:00",
+    "title": "SUPER BOMB POT EDITION ADD-ON",
+    "subtitle": "",
+    "city": "Biel/Bienne",
+    "canton": "BE",
+    "region": "Bern",
+    "organizer": "STATION Poker Club",
+    "venue": "STATION Poker Club",
+    "variant": "TBA",
+    "event_type": "TBA",
+    "buy_in": 75,
+    "is_freeroll": false,
+    "buy_in_label": "CHF 75 + 25",
+    "last_checked": "2026-12-27",
+    "organizer_url": "https://www.station-poker-club.ch/",
+    "chips": null,
+    "slug": "station-super-bomb-pot-edition-add-on-biel-2026-12-30",
+    "provider_logo": "",
+    "source_note": "Buy-in.info aktuelle Hauptkalenderansicht https://buy-in.info/calendar, geprüft am 27.12.2026: Mi 30.12.26, 19:00, STATION Poker Club, SUPER BOMB POT EDITION ADD-ON, CHF 75+25. Stadt/Spielstätte aus dem bestehenden STATION-Veranstalterdatensatz. Variante und Turnierart in der konkreten Kalenderzeile nicht genannt; TBA. Der datierte Termin ist ausdrücklich gelistet; keine Musterfortschreibung."
   }
 ]
