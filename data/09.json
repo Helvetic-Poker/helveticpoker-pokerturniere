@@ -24414,7 +24414,7 @@
     "date_start": "2026-12-28",
     "date_end": "2026-12-28",
     "occurrence_date": "2026-12-28",
-    "time": "17:00",
+    "time": "17:30",
     "title": "Haidy's PLO Warm Up - 2 Gtd !!",
     "subtitle": "",
     "city": "Oberentfelden",
@@ -24427,13 +24427,13 @@
     "buy_in": 0,
     "is_freeroll": true,
     "buy_in_label": "CHF 0 + 40",
-    "last_checked": "2026-12-20",
+    "last_checked": "2026-12-28",
     "organizer_url": "https://24poker.ch/",
     "chips": null,
     "slug": "24poker-haidy-s-plo-warm-up-2-gtd-2026-12-28",
     "provider_logo": "",
     "_ord": 852,
-    "source_note": "Buy-in.info current organizer overview https://buy-in.info/tournaments/132, checked 2026-11-24, explicitly lists 2026-12-28 “Haidy's PLO Warm Up - 2 Gtd !!” with CHF 0 + 40. The organizer overview does not publish a start time for this row; TBA is retained. Variant/type are recorded only where the title explicitly identifies PLO/Omaha/Freezeout; otherwise TBA. Location from the same organizer overview: Industriestrasse 23, 5036 Oberentfelden (AG). No weekly-pattern dates or times were extrapolated."
+    "source_note": "Buy-in.info aktuelle Hauptkalenderansicht https://buy-in.info/calendar, geprüft 2026-12-28: Mo 28.12.26, 17:30, 24Poker, Haidy's PLO Warm Up - 2 Gtd !!, CHF 0+40. Frühere gespeicherte Startzeit 17:00 war falsch; Variante PLO bleibt aus dem Turniertitel."
   },
   {
     "id": "foif-drue-effretikon-foif-dru-freeroll-2026-12-28",
@@ -24514,12 +24514,12 @@
     "_ord": 927
   },
   {
-    "id": "another-poker-basel-hyper-turbo-satellite-small-stack-freezeout-2026-12-28",
+    "id": "another-poker-basel-hyper-turbo-satellite-big-monday-freezeout-2026-12-28",
     "date_start": "2026-12-28",
     "date_end": "2026-12-28",
     "occurrence_date": "2026-12-28",
     "time": "18:30",
-    "title": "Hyper Turbo Satellite Small Stack Freezeout",
+    "title": "Hyper Turbo Satellite Big Monday Freezeout",
     "subtitle": "",
     "city": "Basel",
     "canton": "BS",
@@ -24531,12 +24531,12 @@
     "buy_in": 24,
     "is_freeroll": false,
     "buy_in_label": "CHF 24 + 6",
-    "last_checked": "2026-12-22",
+    "last_checked": "2026-12-28",
     "organizer_url": "https://anotherpoker.ch/",
     "chips": null,
-    "slug": "another-poker-basel-hyper-turbo-satellite-small-stack-freezeout-2026-12-28",
+    "slug": "another-poker-basel-hyper-turbo-satellite-big-monday-freezeout-2026-12-28",
     "provider_logo": "",
-    "source_note": "Titel gemäss aktueller Buy-in.info-Hauptkalenderansicht vom 23.12.2026."
+    "source_note": "Buy-in.info aktuelle Hauptkalenderansicht https://buy-in.info/calendar, geprüft 2026-12-28: Mo 28.12.26, 18:30, Another Poker Basel, Hyper Turbo Satellite Big Monday Freezeout, CHF 24+6. Die aktuelle Veranstalteransicht bestätigt denselben Titel. Frühere Bezeichnung Small Stack Freezeout ist überholt."
   },
   {
     "id": "24poker-24-monday-really-big-omaha-300erfo-2026-12-28",
@@ -24643,12 +24643,12 @@
     "source_note": "Buy-in.info aktuelle Hauptkalenderansicht, ausdrücklich datierter Eintrag; geprüft am 2026-12-20."
   },
   {
-    "id": "another-poker-basel-big-monday-freezeout-120k-20-min-2026-12-28",
+    "id": "another-poker-basel-the-gladiator-120k-20-min-bb-ante-2026-12-28",
     "date_start": "2026-12-28",
     "date_end": "2026-12-28",
     "occurrence_date": "2026-12-28",
     "time": "19:00",
-    "title": "Big Monday Freezeout 120K / 20 Min. / BB Ante",
+    "title": "The Gladiator 120K / 20 Min. / BB Ante",
     "subtitle": "",
     "city": "Basel",
     "canton": "BS",
@@ -24660,12 +24660,12 @@
     "buy_in": 200,
     "is_freeroll": false,
     "buy_in_label": "CHF 200 + 45",
-    "last_checked": "2026-12-27",
+    "last_checked": "2026-12-28",
     "organizer_url": "https://anotherpoker.ch/",
     "chips": null,
-    "slug": "another-poker-basel-big-monday-freezeout-120k-20-min-2026-12-28",
+    "slug": "another-poker-basel-the-gladiator-120k-20-min-bb-ante-2026-12-28",
     "provider_logo": "",
-    "source_note": "Buy-in.info aktuelle Hauptkalenderansicht https://buy-in.info/calendar, zuletzt direkt geöffnet am 27.12.2026: Mo 28.12.26, 19:00, Big Monday Freezeout 120K / 20 Min. / BB Ante, CHF 200+45. Ein früherer Hauptkalender-Abruf desselben Tages zeigte noch „NL Holdem Freezeout 60K / 20 Min. / BB Ante“; die spätere vollständige Hauptkalenderansicht hat Vorrang. Ältere Veranstalter-/Detailtabellen ebenfalls abweichend."
+    "source_note": "Buy-in.info aktuelle Hauptkalenderansicht https://buy-in.info/calendar, geprüft 2026-12-28: Mo 28.12.26, 19:00, Another Poker Basel, The Gladiator 120K / 20 Min. / BB Ante, CHF 200+45. Die aktuelle Veranstalteransicht https://buy-in.info/calendar?forganizer=226 bestätigt denselben Titel. Frühere Bezeichnung Big Monday Freezeout ist überholt."
   },
   {
     "id": "poestli-poker-pokemon-2026-12-28",
@@ -25243,18 +25243,18 @@
     "variant": "TBA",
     "event_type": "TBA",
     "is_freeroll": false,
-    "last_checked": "2026-12-04",
+    "last_checked": "2026-12-28",
     "organizer_url": "https://anotherpoker.ch/",
     "chips": null,
     "provider_logo": "",
     "id": "another-poker-basel-new-year-closing-2026-12-30",
     "date_start": "2026-12-30",
     "time": "19:00",
-    "title": "New Year Closing",
+    "title": "New Year Closing - Ein Herz für Dealer",
     "buy_in": 100,
     "buy_in_label": "CHF 100 + 30",
     "slug": "another-poker-basel-new-year-closing-2026-12-30",
-    "source_note": "Buy-in.info Veranstalteransicht https://buy-in.info/calendar?forganizer=226, abgerufen 04.12.2026: Mi 30.12.26, 19:00, New Year Closing, CHF 100+30. Variante/Turnierart nicht ausdrücklich genannt; TBA."
+    "source_note": "Buy-in.info aktuelle Hauptkalenderansicht https://buy-in.info/calendar, geprüft 2026-12-28: Mi 30.12.26, 19:00, Another Poker Basel, New Year Closing - Ein Herz für Dealer, CHF 100+30. Der gekürzte Titel aus älterem Veranstalter-Snapshot wurde aktualisiert."
   },
   {
     "id": "prestige-poker-dietlikon-30rd-dezember-50er-20-30-2026-12-30",
@@ -25408,5 +25408,30 @@
     "slug": "station-super-bomb-pot-edition-add-on-biel-2026-12-30",
     "provider_logo": "",
     "source_note": "Buy-in.info aktuelle Hauptkalenderansicht https://buy-in.info/calendar, geprüft am 27.12.2026: Mi 30.12.26, 19:00, STATION Poker Club, SUPER BOMB POT EDITION ADD-ON, CHF 75+25. Stadt/Spielstätte aus dem bestehenden STATION-Veranstalterdatensatz. Variante und Turnierart in der konkreten Kalenderzeile nicht genannt; TBA. Der datierte Termin ist ausdrücklich gelistet; keine Musterfortschreibung."
+  },
+  {
+    "id": "hsop-graubuenden-zizers-2026-12-30",
+    "slug": "hsop-graubuenden-zizers-2026-12-30",
+    "date_start": "2026-12-30",
+    "date_end": "2026-12-30",
+    "occurrence_date": "2026-12-30",
+    "time": "19:00",
+    "title": "HSOP GRAUBÜNDEN",
+    "subtitle": "",
+    "city": "Zizers",
+    "canton": "GR",
+    "region": "Graubünden",
+    "organizer": "HSOP Helvetic Series of Poker",
+    "venue": "Haus Löwen (HSOP Pokerlokal)",
+    "variant": "TBA",
+    "event_type": "TBA",
+    "buy_in": 75,
+    "is_freeroll": false,
+    "buy_in_label": "CHF 75 + 25",
+    "last_checked": "2026-12-28",
+    "organizer_url": "https://hsop.ch/",
+    "chips": null,
+    "provider_logo": "",
+    "source_note": "Buy-in.info aktuelle Hauptkalenderansicht https://buy-in.info/calendar, geprüft 2026-12-28: Mi 30.12.26, 19:00, HSOP Helvetic Series of Poker, HSOP GRAUBÜNDEN, CHF 75+25. Die Hauptkalenderansicht enthält dieselbe Kombination zweimal mit unterschiedlichen Registrierungs-/Kapazitätsanzeigen (9/18 und 15/27), aber identischem Datum, Veranstalter, Titel, Uhrzeit und Buy-in. Als ein semantisches Turnier gespeichert, um keine Dublette zu erzeugen. Variante und Turnierart nicht in der konkreten Kalenderzeile spezifiziert; TBA."
   }
 ]
